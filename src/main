@@ -1,0 +1,8 @@
+// src/main.c
+#include <stdio.h>
+#include "core.h"
+
+int main() {
+	printf("ICDB is running\n");
+	return 0;
+}
